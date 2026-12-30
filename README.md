@@ -17,8 +17,10 @@ AuthZero signs people in, decides what they and their AI agents may do, and show
 ### Start here
 
 - [Create an account](https://console.authzero.dev) and follow the [quickstart](https://developers.authzero.dev/quickstart).
+- Start from an [example](https://github.com/authzerodotdev/examples): a website with sign-in, an MCP server, an agent.
 - Describe your tenant in files with the [Terraform provider](https://github.com/authzerodotdev/terraform-provider-authzero) or the [starter module](https://github.com/authzerodotdev/terraform-authzero-saas).
 - Let Claude do the work with the [plugin](https://github.com/authzerodotdev/claude-plugin), or connect any MCP client to `https://mcp.authzero.dev/mcp`.
-- Sign a GitHub Actions job in [without a secret](https://github.com/authzerodotdev/sandbox-check).
+- Sign a GitHub Actions job in [without a secret](https://github.com/authzerodotdev/token-action).
+- Build your own client from the [OpenAPI descriptions](https://github.com/authzerodotdev/openapi).
 
 [Website](https://authzero.dev) · [Documentation](https://developers.authzero.dev) · [Blog](https://blog.authzero.dev) · [isroil@authzero.dev](mailto:isroil@authzero.dev)
