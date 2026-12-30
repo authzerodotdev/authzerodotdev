@@ -2,7 +2,7 @@
 
 AuthZero signs people in, decides what they and their AI agents may do, and shows you when something looks wrong.
 
-| | |
+| Product | What it does |
 |---|---|
 | [**Sign-in**](https://authzero.dev/products/sign-in) | Sign-in pages with your name on them |
 | [**Enterprise SSO**](https://authzero.dev/products/enterprise-sso) | Your customers' employees sign in at their own company |
